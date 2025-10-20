@@ -1,0 +1,75 @@
+002 - Introdução às Metodologias Ágeis
+
+Resumo do Vídeo: Introdução às Metodologias Ágeis
+O vídeo detalha o foco e os objetivos das metodologias ágeis, contrastando-as com a gestão tradicional e mostrando suas vantagens tanto para o cliente quanto para a equipe de desenvolvimento.
+
+Objetivo Principal do Ágil: O Foco no Cliente
+Maximizar as entregas e vantagens para o cliente de forma contínua e interativa.
+
+O cliente participa ativamente da formação do valor do produto, testando, sugerindo e adaptando.
+
+O cliente pode ser interno (outra área da empresa) ou externo.
+
+Vantagens para o Cliente
+Agilidade nas entregas: Planejamento contínuo e adaptável, com ciclos reduzidos e entregas mais curtas.
+
+Múltiplas e incrementais entregas: Permite ajustes e correções ao longo do processo.
+
+Visualização parcial do produto: O cliente vê e interage com o produto em desenvolvimento, não apenas no final.
+
+Integração e Transparência: O cliente faz parte da equipe, garantindo um produto mais próximo das suas necessidades.
+
+Customização do produto: Possibilita que o cliente traga detalhes e características que não havia pensado antes, como na personalização de um smartphone.
+
+Rápidas modificações e atendimento a solicitações: Correções e novas funções são implementadas com base no feedback constante dos usuários.
+
+Vantagens para a Equipe de Desenvolvimento
+Entregas rápidas e frequentes: Permite "errar pequeno, errar rápido e corrigir rápido", reduzindo o impacto dos erros.
+
+Equipes menores e focadas: Mais produtivas devido à comunicação facilitada.
+
+Qualidade final superior: Mais provas e testes ao longo do processo.
+
+Melhor gerenciamento de expectativas: Entregas periódicas permitem maior acompanhamento.
+
+Previsão de cronograma e custos mais acurada: Devido aos "Time Boxes" (caixinhas de tempo) para etapas menores.
+
+Mitigação de riscos: Etapas pequenas facilitam a identificação e gerenciamento de riscos.
+
+Participação do cliente: Identificação rápida de bugs e falhas.
+
+Características Adicionais do Ágil
+Ciclos de Vida: Focados no fluxo, incrementais e interativos (fazer, testar, descobrir erros, voltar, adaptar).
+
+Fluxo de Trabalho Visual: Uso de ferramentas como o Kanban (post-its ou apps como Trello, Planner, Asana) para organizar e visualizar o "To Do", "Doing", "Done".
+
+Processo Iterativo e Incremental: São complementares; iterativo é o processo de idas e vindas de teste, incremental é a adição de novas funcionalidades a partir de feedbacks.
+
+TDD (Test-Driven Development): Focado em testes contínuos.
+
+Comunicação: Fundamental devido à interatividade.
+
+Planejamento incremental: Planejamento por etapas, e não apenas no início.
+
+Refatoração: Melhoria contínua do código/produto.
+
+Integração Sistêmica e Contínua: Necessidade de enxergar o todo do projeto, não apenas as "caixinhas".
+
+Como o Ágil se Conecta ao UX:
+Este vídeo é praticamente um manifesto de UX disfarçado de introdução a metodologias ágeis! Veja como ele se alinha perfeitamente com o que você aprenderá em UX:
+
+"Foco no cliente": Este é o mantra do UX. Tudo o que fazemos em UX gira em torno de entender, servir e encantar o usuário/cliente. A metodologia ágil nasceu com essa premissa.
+
+"Entregas contínuas e interativas": O cerne do processo de UX é a iteração. Você cria, testa com usuários, aprende, ajusta e refina. Isso é exatamente o que o Ágil propõe.
+
+"Cliente fazendo parte da formação do valor": Em UX, chamamos isso de Design Centrado no Usuário. O usuário não é um espectador, é um participante ativo na cocriação do produto. Suas pesquisas de UX (entrevistas, testes de usabilidade) serão as formas de trazer o cliente para dentro do processo.
+
+"Múltiplas entregas incrementais": Pense nos seus protótipos em UX. Primeiro, um rascunho. Depois, um wireframe. Em seguida, um protótipo de baixa fidelidade, depois de alta fidelidade. Cada um é uma "entrega incremental" que permite testar, coletar feedback e refinar antes de construir a versão final.
+
+"Mitigação de riscos" / "Errando pequeno, errando rápido": Em UX, testar protótipos cedo e frequentemente é muito mais barato do que descobrir um erro crítico depois que o produto já está desenvolvido e lançado. O Ágil abraça essa filosofia de aprendizado contínuo e minimização de riscos.
+
+"Comunicação fundamental": Designers de UX precisam ser excelentes comunicadores para defender o usuário, apresentar soluções, colaborar com desenvolvedores e alinhar expectativas com stakeholders.
+
+"Visualização do fluxo de trabalho (Kanban)": Muitas equipes de UX utilizam quadros Kanban ou ferramentas similares para gerenciar suas tarefas de pesquisa, design e teste, trazendo transparência e organização.
+
+Este vídeo não só te introduziu ao Ágil, mas também te deu um "preview" de como será o seu dia a dia como UX Designer em uma equipe que adota essa metodologia. Você vai ser uma peça chave nesse ciclo de entregas contínuas e focadas no usuário.

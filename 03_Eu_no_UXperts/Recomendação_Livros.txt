@@ -1,0 +1,54 @@
+Recomendação de Livros 
+
+Excelente recomendação do seu curso! Apresentar esses dois livros agora, no início da sua trilha técnica, é a jogada perfeita. Se existisse uma "Bíblia do UX", ela seria composta por esses dois volumes. São as leituras mais fundamentais e universalmente recomendadas da área.
+
+Ler "O Design do Dia a Dia" e "Não Me Faça Pensar" não é apenas um complemento, é a construção do alicerce sobre o qual todo o resto do seu conhecimento será edificado.
+
+Deixe-me dar um resumo detalhado de cada um e por que eles são tão importantes:
+
+1. "O Design do Dia a Dia" de Donald A. Norman
+Quem é o autor? Don Norman é um cientista cognitivo e um dos pais fundadores do campo de UX. Ele foi vice-presidente da Apple e ajudou a moldar a forma como pensamos sobre a interação humano-computador.
+
+Qual é a ideia central?
+Este livro ensina você a enxergar o mundo através dos olhos de um designer de experiência. Norman analisa objetos comuns — portas, telefones, fogões — para explicar por que alguns são fáceis e intuitivos de usar, enquanto outros nos deixam frustrados e nos sentindo "burros". A tese principal dele é revolucionária: se você não consegue usar algo, a culpa não é sua, é do design.
+
+Conceitos-Chave que você vai aprender:
+
+Afordância (Affordance): Refere-se às propriedades de um objeto que sugerem como ele pode ser usado. Uma cadeira "dá a entender" (affords) que se pode sentar nela. Um botão na tela "dá a entender" que pode ser clicado.
+
+Significantes (Signifiers): São as pistas visuais que comunicam a afordância. O texto "Empurre" em uma porta é um significante. A sombra em um botão digital que o faz parecer elevado é um significante de que ele pode ser pressionado.
+
+Mapeamento (Mapping): A relação entre os controles e seus efeitos. O exemplo clássico é o fogão: quando a disposição dos botões corresponde à disposição das bocas, o mapeamento é bom e o uso é intuitivo.
+
+Feedback (Retorno): A resposta que o sistema dá ao usuário após uma ação. Um som de clique, um botão que muda de cor, uma barra de progresso. O feedback confirma que a ação foi recebida e informa o resultado.
+
+Modelo Conceitual (Conceptual Model): A imagem mental que o usuário tem de como um sistema funciona. Um bom design garante que o modelo conceitual do usuário corresponda ao funcionamento real do sistema.
+
+Por que é fundamental para você?
+Este livro te dará os princípios psicológicos e cognitivos por trás de uma boa experiência. Ele te ensina o "porquê" das coisas funcionarem (ou não). Depois de lê-lo, você nunca mais olhará para uma porta ou um aplicativo da mesma forma.
+
+2. "Não Me Faça Pensar (Atualizado)" de Steve Krug
+Quem é o autor? Steve Krug é um consultor de usabilidade altamente respeitado, conhecido por sua abordagem pragmática, direta e bem-humorada.
+
+Qual é a ideia central?
+O título é a tese: a regra número um para qualquer produto digital (site, aplicativo) é que ele deve ser óbvio e autoexplicativo. O usuário não deve ter que parar e pensar sobre como usar a interface. Cada segundo de hesitação ou dúvida aumenta a frustração e a chance de ele abandonar o produto.
+
+Conceitos-Chave que você vai aprender:
+
+A Primeira Lei da Usabilidade: "Não me faça pensar." Simples assim.
+
+Como as pessoas realmente usam a web: Elas não leem, elas escaneiam (passam o olho). Elas não fazem a escolha ótima, elas se contentam com a primeira opção razoável (satisficing). Elas não tentam entender como as coisas funcionam, elas simplesmente saem usando e se atrapalham.
+
+Design para Escaneabilidade: Como usar hierarquia visual, títulos, listas e espaços em branco para criar páginas que sejam fáceis de "passar o olho" e encontrar a informação desejada.
+
+A Importância das Convenções: Use padrões de design que as pessoas já conhecem (logo no canto superior esquerdo, ícones de carrinho de compras, etc.). Reinventar a roda só confunde o usuário.
+
+Testes de Usabilidade Simplificados: Krug desmistifica os testes de usabilidade, mostrando como você pode obter insights valiosíssimos com testes simples, baratos e rápidos, com apenas 3 a 5 usuários.
+
+Por que é fundamental para você?
+Se o livro de Norman é a "física" da interação, o de Krug é a "engenharia" aplicada à web. Ele te dará as regras práticas, diretas e acionáveis para projetar interfaces digitais que funcionem no mundo real. É o guia de campo perfeito para o seu trabalho diário em UX.
+
+Como os Dois Livros se Completam
+Norman (O Design do Dia a Dia) te ensina a pensar sobre os princípios universais do design e da cognição humana.
+
+Krug (Não Me Faça Pensar) te ensina a aplicar esses princípios de forma pragmática e focada no contexto digital.

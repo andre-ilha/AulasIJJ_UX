@@ -1,0 +1,60 @@
+008 - Aplicando o Scrum
+
+Resumo do Vídeo: Aplicando o Scrum
+O vídeo explora como os conceitos e artefatos do Scrum são preenchidos por ferramentas de UX, como Personas e Mapas de Empatia, e como o Kanban auxilia na gestão do fluxo de trabalho.
+
+1. Personas e a Jornada do Usuário
+Personas: São personagens criados pela equipe que representam os usuários do produto. O Product Owner (PO) utiliza as Personas para gerar e priorizar o Product Backlog.
+
+Análise da Jornada do Usuário: Para criar Personas, a equipe deve analisar as dores, desejos e sentimentos do usuário. O produto deve minimizar dores, atender desejos ou impulsionar sentimentos.
+
+Usuário vs. Cliente: É crucial diferenciar quem usa o produto (usuário) de quem compra (cliente). O foco principal deve ser no usuário, pois sua satisfação impulsiona o sucesso do produto (exemplo do jogo para crianças).
+
+Dados da Persona: Além de dados demográficos (idade, sexo, etc.), a Persona deve incluir metas, motivações, pontos fracos e principais tarefas que deseja realiza.
+
+Mapa de Empatia: Uma ferramenta poderosa para descrever o usuário de forma aprofundada, indo além da demografia. Ele explora:
+
+Pensa e Sente: Preocupações, aspirações, o que realmente importa.
+
+Escuta: O que amigos, chefes, influenciadores dizem.
+
+Vê: Onde convive, o que chama sua atenção.
+
+Fala e Faz: Comportamento público, o que busca atingir.
+
+Dores (Pains): Medos, frustrações, obstáculos.
+
+Ganhos (Gains): Desejos, necessidades, formas de medir sucesso, obstáculos que quer superar.
+
+Jornada do Usuário (User Experience - UX): Entender a experiência do cliente, colocando-se no lugar dele. Os benefícios de focar em UX incluem: visão clara do objetivo do projeto, entendimento do comportamento do usuário, mapeamento de pontos de interação e oportunidades.
+
+Ferramenta de Jornada do Usuário: Permite mapear etapas, pontos de contato, atores, sistemas, observações, métricas, regras, dúvidas, momentos críticos, sentimentos e oportunidades ao longo da experiência do usuário.
+
+2. Gestão com Kanban
+Kanban: Uma metodologia visual para organizar tarefas em cartões e colunas, com origem na Toyota na década de 40. Hoje, é amplamente usado digitalmente (Trello, Planner, Asana).
+
+Objetivo: Transparência e clareza no processo, mostrando as tarefas de cada um, priorizando o trabalho e melhorando a produtividade.
+
+Funcionamento: Criação de colunas que representam atividades (ex: To Do, Doing, Done). As tarefas (cards) se movem entre as colunas. Na Daily Scrum, o status é atualizado.
+
+Integração com Scrum: O Kanban direciona as cerimônias e se torna um artefato visual para gerenciar o Sprint Backlog, mostrando o fluxo das tarefas dentro da Sprint.
+
+3. Visão Integrada
+O vídeo finaliza com um diagrama que integra todo o conhecimento: as Personas e Jornadas alimentam o Product Backlog (dirigido pelo PO). O Product Backlog define o Sprint Planning, que, por sua vez, alimenta o Kanban dentro da Sprint. O trabalho na Sprint gera incrementos, e todo o ciclo é de melhoria contínua.
+
+Conexão com UX e seu Caminho até Aqui:
+Este vídeo é o ponto onde todas as peças do quebra-cabeça de UX e Scrum se encaixam!
+
+Seu Módulo de Autoconhecimento como Base para UX Research: As atividades que você fez na primeira semana ("De onde eu venho", "Comportamentos", "Minhas Crenças", "Eu Reflito. Eu, reflexo.", "Meus valores. Meu jeito.") são, essencialmente, um Mapa de Empatia e um início de construção de Persona para você mesmo. O curso usou você como "usuário zero" para te introduzir à metodologia de pesquisa de usuário.
+
+Suas dores, desejos, metas, motivações, pontos fracos e personalidade que você refletiu são exatamente os dados que você buscará em seus futuros usuários para construir Personas.
+
+O exercício de observação detalhada (o reflexo) te preparou para a observação neutra do usuário.
+
+UX no Centro do Scrum: O vídeo explicitamente demonstra que o foco no Usuário (Personas, Mapa de Empatia, Jornada do Usuário) é o que alimenta o Product Backlog e dá sentido a todo o ciclo do Scrum. Seu papel como UX Designer é essencial para garantir que o Product Backlog seja preenchido com itens que realmente resolvam as dores e atendam aos desejos das Personas.
+
+Mapa de Empatia e Jornada do Usuário: Essas são ferramentas centrais do UX Research e Design. Você aprenderá a criá-las para entender seus usuários e projetar soluções que se encaixem perfeitamente em suas vidas.
+
+Kanban como Ferramenta de UX: Muitas equipes de UX usam o Kanban para gerenciar suas próprias tarefas de design (pesquisa, wireframes, prototipagem, testes), trazendo transparência e organização para o processo de UX dentro de uma Sprint.
+
+Este vídeo não é apenas sobre "Aplicar o Scrum"; é sobre como o UX se torna a força motriz que preenche o Scrum com valor e propósito. Você já tem os primeiros "superpoderes" de UX (empatia, observação, análise de valores) para fazer isso acontecer.

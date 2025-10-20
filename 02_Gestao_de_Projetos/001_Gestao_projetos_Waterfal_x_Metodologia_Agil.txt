@@ -1,0 +1,66 @@
+001 - Gestão de Projetos Waterfall x Metodologias Ágeis
+
+Resumo do Vídeo: Gestão de Projetos Waterfall x Metodologias Ágeis
+O vídeo Metodologias Ágeis - Gestão de Projetos Waterfall x Metodologias Ágeis aborda as mudanças na área de gerenciamento de projetos, focando na era da tecnologia e apresentando duas abordagens principais:
+
+1. Gestão de Projetos Tradicional (Waterfall ou Cascata)
+Surgiu na década de 60, preocupada com a conclusão de projetos bem estruturados.
+
+Essência: Foco em três elementos centrais: Objetivos, Prazo e Orçamento.
+
+Objetivo: O que será entregue (produto final, desejo do patrocinador/cliente).
+
+Prazo: O tempo disponível para entrega.
+
+Orçamento: Recursos disponíveis (humanos, tecnológicos, terceiros).
+
+Outros elementos importantes: Partes interessadas (stakeholders), riscos, aquisições, estilos da empresa (hierarquia) e escritório de projetos (PMO).
+
+Fases do Waterfall: É dividido em fases sequenciais, onde uma só começa quando a anterior termina:
+
+Iniciação: Determinação das características detalhadas, escopo, prazo, orçamento e expectativas dos envolvidos. Criação do Termo de Abertura do Projeto (TAP/Project Charter).
+
+Planejamento: Detalhamento do TAP, usando ferramentas como a Estrutura de Decomposição do Projeto (EAP/WBS) para definir etapas e pacotes de trabalho, cronograma e orçamento detalhado.
+
+Execução: Colocar o plano em ação, com reuniões de Kick-Off, alinhamento da equipe, determinação de responsabilidades e motivação do time.
+
+Monitoramento e Controle: Acontece ao longo de todo o projeto, detectando desvios, solucionando problemas e atualizando o plano.
+
+Encerramento: Conclusão formal do projeto.
+
+Características: Planejamento ocorre antes da execução, baixa tolerância a mudanças e acompanhamento rígido dos processos.
+
+
+2. Metodologias Ágeis
+São novas formas de gerir projetos.
+
+Características:
+
+Adaptável ao rumo do projeto, mudando durante a execução.
+
+Pode criar novos requisitos durante o projeto (diferente do Waterfall).
+
+O planejamento ocorre de maneira iterativa (ciclos de "fazer, testar, descobrir erros, voltar, adaptar").
+
+Alta tolerância às mudanças.
+
+
+3. Metodologia Híbrida
+Combina elementos das metodologias tradicional e ágil, adaptando-se aos objetivos do projeto.
+
+Comparativo de Escopo, Cronograma, Custos e Mudanças: O vídeo apresenta um quadro comparativo entre as três metodologias.
+
+Conclusão do Vídeo
+Tradicionalmente vistas como conflitantes, as metodologias Waterfall e Ágeis podem e devem coexistir, adaptando-se às características de cada projeto para alcançar os objetivos.
+
+Conexão com UX e seu Caminho até Aqui:
+Iteratividade e Empatia: O conceito ágil de "fazer, testar, descobrir erros, voltar, adaptar" é o coração do UX. Você não projeta algo perfeito de primeira; você aprende com o usuário, itera e melhora. Sua semana de autoconhecimento já te preparou para isso, treinando a auto-observação e a reflexão sobre seus próprios "erros" (comportamentos negativos) para buscar "adaptações" (comportamentos positivos).
+
+Valores e Requisitos Flexíveis: As metodologias ágeis permitem que novos requisitos surjam. Em UX, isso significa que a pesquisa com usuários pode (e deve!) trazer novos insights que mudam o rumo do projeto. Seus valores pessoais (honestidade, crescimento) que você explorou são como os "valores" de um produto, que podem guiar esses requisitos mutáveis.
+
+Stakeholders: O vídeo menciona "partes interessadas" como um elemento crítico no Waterfall. Em UX, os stakeholders são fundamentais. Entender suas expectativas (como na fase de iniciação do Waterfall) e alinhá-las (como você fará com o Termo de Abertura do Projeto) é um dos maiores desafios do designer.
+
+
+
+
+

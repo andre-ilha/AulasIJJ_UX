@@ -1,0 +1,75 @@
+007 - Cerimônias do Scrum
+
+Resumo do Vídeo: Cerimônias do Scrum
+O vídeo aborda as quatro cerimônias (eventos ou ritos) essenciais do Scrum, que trabalham em conjunto com os artefatos (Product Backlog, Sprint Backlog e Incremento) e os papéis (Developers, Product Owner e Scrum Master) para formar um ciclo contínuo de planejamento, execução, inspeção e adaptação.
+
+As 4 Cerimônias do Scrum
+Sprint Planning (Planejamento da Sprint):
+
+Onde ocorre: No início de cada Sprint.
+
+Objetivo: A equipe (Developers, Product Owner e Scrum Master) define o que será feito na próxima Sprint (selecionando itens do Product Backlog para formar o Sprint Backlog), por que esses itens são importantes (objetivo da Sprint) e como o trabalho será realizado.
+
+Duração: Geralmente de duas a oito semanas.
+
+Daily Scrum (Reunião Diária):
+
+Onde ocorre: Diariamente (todos os dias úteis) durante a Sprint.
+
+Objetivo: Uma reunião curta (15 a 30 minutos) para os Developers inspecionarem o progresso em direção à Meta da Sprint e adaptarem o Sprint Backlog conforme necessário. Eles respondem a três perguntas: O que fiz ontem? O que farei hoje? Quais impedimentos encontrei?
+
+Quem participa: Principalmente os Developers, mediado pelo Scrum Master. O Product Owner pode participar.
+
+Foco: Alinhamento rápido e identificação de impedimentos para o Scrum Master remover. Debates longos são resolvidos à parte.
+
+Sprint Review (Revisão da Sprint):
+
+Onde ocorre: Ao final de cada Sprint.
+
+Objetivo: Inspecionar o Incremento do produto resultante da Sprint e adaptar o Product Backlog conforme necessário. A equipe apresenta o trabalho realizado para os stakeholders (Product Owner, Scrum Master, e outros interessados como clientes e gerentes).
+
+Foco: Avaliar o produto e o valor entregue. Registra o que foi feito, o que não foi, o que precisa ser adaptado e o que se tornou um incremento.
+
+Sprint Retrospective (Retrospectiva da Sprint):
+
+Onde ocorre: Após a Sprint Review e antes do próximo Sprint Planning.
+
+Objetivo: Inspecionar o Scrum Team e planejar melhorias para a próxima Sprint. A equipe reflete sobre o processo de trabalho, comunicação, colaboração, ferramentas, etc.
+
+Foco: Avaliar o time e como ele trabalhou. Identificar o que funcionou bem, o que não funcionou e o que pode ser melhorado para a próxima Sprint.
+
+O Ciclo Contínuo do Scrum
+O vídeo apresenta o fluxo completo do Scrum em um diagrama, mostrando como o Product Owner define o Product Backlog, que alimenta o Sprint Planning e o Sprint Backlog. Durante a Sprint, os Developers trabalham com o apoio do Scrum Master e as Daily Scrums. Ao final, ocorrem a Sprint Review (avaliando o produto/incremento) e a Sprint Retrospective (avaliando o time e o processo). Os aprendizados dessas duas cerimônias realimentam o próximo Sprint Planning, reiniciando o ciclo de melhoria contínua.
+
+Conexão com UX e seu Caminho até Aqui:
+As cerimônias do Scrum são onde o trabalho de UX se torna visível e impacta diretamente o desenvolvimento do produto.
+
+Sprint Planning e UX: Você, como UX Designer (parte dos Developers), participará ativamente para:
+
+Entender o Objetivo da Sprint: O que de valor para o usuário a equipe pretende entregar?
+
+Definir o que será feito: Detalhar os itens do Product Backlog com uma perspectiva centrada no usuário, garantindo que os requisitos de UX estejam claros.
+
+Planejar como será feito: Estimar o esforço necessário para pesquisa, criação de wireframes, protótipos e testes de usabilidade para os itens da Sprint.
+
+Daily Scrum e UX: Você compartilhará seu progresso em pesquisas, wireframes ou protótipos, e informará sobre quaisquer impedimentos que afetem seu trabalho (ex: "Não consegui falar com usuários para testes", "Preciso de um feedback do PO sobre este fluxo").
+
+Sprint Review e UX: Esta é uma cerimônia crucial para você! É o momento de:
+
+Apresentar as soluções de design: Mostrar os protótipos e as funcionalidades desenvolvidas com uma perspectiva de UX, explicando como elas resolvem problemas do usuário.
+
+Coletar feedback: Receber feedback direto de stakeholders e, idealmente, de usuários reais, sobre a experiência. Isso realimenta o Product Backlog com novos incrementos ou refinamentos.
+
+Validar o valor: Demonstrar que o "incremento" realmente agrega valor para o usuário, conectando-se diretamente aos princípios do Lean.
+
+Sprint Retrospective e UX: Sua perspectiva sobre o processo de trabalho será valiosa:
+
+Melhorar a colaboração: Como a equipe de UX se integrou com os desenvolvedores? A comunicação foi eficiente?
+
+Otimizar processos de UX: Há como fazer pesquisas ou protótipos de forma mais eficiente na próxima Sprint?
+
+Aplicar o autoconhecimento: Lembra da sua reflexão sobre "comportamentos positivos e negativos" e "autoavaliação"? A Retrospective é a aplicação prática disso em um contexto de equipe.
+
+O exemplo final do vídeo sobre usar o Scrum para gerenciar seus próprios estudos é fantástico! É uma forma prática de aplicar tudo o que você aprendeu. Você pode ter um "Product Backlog" com todas as matérias do curso, e cada semana/módulo ser uma "Sprint". Ao final, você faz a "Sprint Review" (entreguei as atividades? Entendi a matéria?) e a "Sprint Retrospective" (como posso melhorar meu método de estudo para a próxima semana?).
+
+Com a compreensão dos artefatos, papéis e agora as cerimônias, você tem uma visão completa de como o Scrum funciona e, mais importante, de como seu futuro trabalho em UX se encaixará perfeitamente nesse ecossistema.

@@ -1,0 +1,65 @@
+011 - Liderança Ágil
+
+Resumo do Vídeo: Liderança Ágil
+O vídeo explica que as metodologias ágeis transformaram a forma de funcionar das empresas, impactando a mentalidade das pessoas e a cultura organizacional. A agilidade, em mais de 20 anos, deixou de ser apenas uma forma de executar projetos para se tornar uma forma de existir das organizações [01:01]. Isso gerou movimentos como o "RH Ágil" e a necessidade de um novo tipo de líder: o Líder Ágil.
+
+O que é Liderança
+Liderança é composta por três elementos: Líder, Liderado e Contexto. A mudança em qualquer um deles altera a liderança.
+
+Liderança não é uma competência isolada, mas um pacote de competências.
+
+Exemplo 1: Hierarquia Invertida na Ambev
+A Ambev organiza suas equipes em Squads (times com um objetivo específico).
+
+Liderança por Expertise: No modelo ágil, a hierarquia pode não ser pela função, mas pela expertise e pela área do projeto. O vídeo mostra um exemplo onde o CEO (Flávio) faz parte de uma Squad, mas quem comanda e determina o sucesso do produto nessa Squad é o Product Owner (Testes), que tem a expertise para aquela entrega.
+
+Respeito às Expertises: Para que isso funcione, é crucial que líderes hierárquicos "abram mão" do seu poder formal e respeitem a expertise da equipe.
+
+Exemplo 2: Cultura de Engenharia do Spotify (Autonomia vs. Alinhamento)
+O Spotify visualiza a relação entre autonomia (dar autoridade e responsabilidade às pessoas) e alinhamento (direcionamento claro para um objetivo comum).
+
+Quatro Quadrantes (Problema da "Ponte sobre o Rio"):
+
+Baixo Alinhamento / Baixa Autonomia: Equipes perdidas, sem saber o que fazer.
+
+Alto Alinhamento / Baixa Autonomia: Equipes eficientes, mas desmotivadas (apenas seguindo ordens: "construam uma ponte").
+
+Baixa Alinhamento / Alta Autonomia: Equipes felizes, mas descoordenadas (cada um vai para uma direção diferente: "espero que alguém esteja resolvendo o problema do rio").
+
+Alto Alinhamento / Alta Autonomia (O Ideal do Líder Ágil):
+
+O líder define o objetivo ("Precisamos cruzar o rio").
+
+A equipe tem autonomia para decidir a melhor solução (ponte, túnel, bondinho, etc.).
+
+Isso leva a soluções mais criativas, otimizadas e eficazes, pois o time é respeitado e motivado a contribuir.
+
+Essência da Liderança Ágil
+Participação e Contribuição: Pressupõe que as pessoas precisam participar ativamente na construção das soluções.
+
+Respeito à Expertise: Valoriza a contribuição individual e coletiva, vendo as pessoas como seres pensantes, e não apenas "ferramentas".
+
+Motivação e Propósito: Extrai o melhor das pessoas, motivando-as a contribuir com soluções significativas.
+
+Menos Hierarquia e Mais Alinhamento: Liderança que prioriza o alinhamento de objetivos e a autonomia do time, em vez de um controle rígido.
+
+Cultura de Trabalho Aberta e Respeitosa: Contribui para um ambiente onde as pessoas podem crescer, aprender e ter sua expertise valorizada.
+
+Conexão com UX e seu Caminho até Aqui:
+Este vídeo é um divisor de águas para entender não só o ambiente de trabalho, mas também seu próprio papel de influência como UX Designer.
+
+Autoconhecimento e Liderança Ágil: Lembra de suas reflexões sobre autonomia, auto-transcendência e fertilização cruzada no módulo de autoconhecimento? O líder ágil busca exatamente essas características em suas equipes. Seu desenvolvimento pessoal nessa área é um preparo para esse novo modelo.
+
+UX como Promotor de Alinhamento e Autonomia:
+
+Alinhamento: Como UX Designer, você ajuda a criar esse "alto alinhamento" ao garantir que todos entendam quem é o usuário, quais são suas dores e qual o valor que o produto precisa entregar. Ferramentas como Personas, Mapas de Empatia e Jornadas do Usuário (que você já aprendeu) são cruciais para alinhar a visão da equipe e dos stakeholders em torno do usuário.
+
+Autonomia: Um bom UX Designer capacita a equipe a tomar decisões centradas no usuário, fornecendo insights e validando soluções, o que contribui para a autonomia do time.
+
+Liderança sem Cargo: Em um ambiente ágil, você pode liderar a discussão sobre a experiência do usuário, defender as necessidades do cliente e guiar a equipe em direção a soluções mais empáticas, mesmo sem ter um cargo de "líder" formal. Sua expertise em UX será sua maior ferramenta de influência.
+
+Respeito à Expertise: Você, como especialista em experiência do usuário, será a "expertise" que a liderança ágil deve respeitar e valorizar na construção do produto. Sua voz será fundamental para o sucesso.
+
+Desenvolvimento de Soluções Criativas: O exemplo da ponte ilustra que a autonomia, combinada com o alinhamento, leva a soluções mais criativas e eficazes. O UX é o campo onde essa criatividade é canalizada para resolver problemas reais dos usuários.
+
+Este vídeo mostra que as metodologias ágeis não são apenas um "conjunto de regras", mas uma transformação cultural que coloca as pessoas no centro (tanto os usuários externos quanto os membros da equipe interna). Para você, como futuro UX Designer, isso significa um ambiente de trabalho que valoriza a colaboração, a adaptabilidade e, acima de tudo, o foco no ser humano.

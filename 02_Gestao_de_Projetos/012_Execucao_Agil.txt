@@ -1,0 +1,53 @@
+012 - Execução Ágil
+
+Resumo do Vídeo: Execução Ágil
+O vídeo define execução como o caminho que leva a estratégia para o resultado [00:31]. Para que a execução ágil aconteça de forma eficaz, ela depende de vários elementos:
+
+Elementos da Execução Ágil
+Estratégia Clara: As pessoas precisam saber o que executar para alcançar o resultado. A falta de clareza na estratégia impede a execução adequada.
+
+Indicadores Adequados (Metas SMART/FAST):
+
+SMART: Metas devem ser Específicas, Mensuráveis, Atingíveis, Realistas e com Prazo definido (Time-bound).
+
+FAST: Metas devem ser Frequentes (nas discussões), Ambiciosas, Específicas (com etapas) e Transparentes para todos.
+
+Comunicação Contextualizada: É fundamental que a comunicação seja clara e compreensível para as pessoas que estão executando, garantindo que o software (ou produto/serviço) seja funcional e entregue valor de maneira rápida e contínua.
+
+Pessoas Certas: Ter as pessoas certas na organização, comprometidas e dispostas a contribuir, é crucial para o sucesso da execução. O livro "Empresas Feitas para Vencer" de Jim Collins é citado como referência.
+
+Prestação de Contas: É uma disciplina fundamental no Ágil. No Scrum, acontece constantemente através da Daily Scrum, Sprint Review e Sprint Retrospective.
+
+Pirâmide de Patrick Lencioni: A falta de prestação de contas (responsabilidade) leva à falta de comprometimento e atenção aos resultados, que, por sua vez, são baseados na falta de confiança e medo de conflitos.
+
+Motivação e Engajamento: Times precisam estar integrados e trabalhar juntos para alcançar resultados. Não basta ter um "time de estrelas" se não houver engajamento.
+
+Liberando a Motivação (Motivação 3.0 - Daniel Pink)
+Daniel Pink, em seu livro "Motivação 3.0", argumenta que a motivação não se baseia apenas em punição (1.0) ou recompensa (2.0), mas em três elementos duradouros:
+
+Responsabilidade e Excelência (Autodomínio): Ter clareza sobre as atividades, padrões a serem alcançados e a reputação. Isso está intimamente ligado à prestação de contas do Scrum.
+
+Autonomia: Ter poder de escolha, autoridade e conhecimento para tomar decisões no trabalho. Pessoas com autonomia são mais motivadas e engajadas.
+
+Propósito: Compreender a razão para fazer o que se faz, o benefício para o cliente e o valor agregado. Isso é definido no Sprint Planning.
+
+A aplicação da metodologia ágil na execução aumenta o engajamento do time e a força para alcançar resultados.
+
+Conexão com UX e seu Caminho até Aqui:
+Este vídeo reforça a centralidade do UX na execução ágil, especialmente em relação à motivação e ao propósito.
+
+Estratégia Clara e Indicadores Adequados (Metas SMART/FAST) para UX: Para um UX Designer, a estratégia clara significa entender o problema do usuário a ser resolvido. Os indicadores SMART/FAST podem ser métricas de UX (taxa de sucesso da tarefa, tempo na tarefa, satisfação do usuário, etc.) que você ajudará a definir para medir o impacto do seu design.
+
+Comunicação Contextualizada em UX: Sua habilidade de comunicação é vital para traduzir as necessidades dos usuários para a equipe e para os stakeholders, garantindo que a "estratégia" (o que o usuário precisa) seja compreendida e executada.
+
+Pessoas Certas e Motivação 3.0 (Autonomia, Autodomínio, Propósito):
+
+Autonomia: Como UX Designer, você precisa de autonomia para conduzir pesquisas, testar e propor soluções. A liderança ágil deve garantir isso.
+
+Responsabilidade e Excelência: Seu trabalho em UX exige excelência na compreensão do usuário e na criação de soluções. A prestação de contas nas cerimônias do Scrum é uma oportunidade para demonstrar essa responsabilidade.
+
+Propósito: O trabalho do UX é intrinsecamente ligado ao propósito: criar produtos que realmente melhorem a vida das pessoas. Esse alinhamento com o propósito é uma fonte poderosa de motivação. Seu módulo de autoconhecimento te ajudou a identificar seus próprios valores e propósitos, o que facilita essa conexão no trabalho.
+
+Prestação de Contas em UX: Você prestará contas na Daily Scrum (progresso do design), na Sprint Review (o design entregou o valor esperado para o usuário?) e na Sprint Retrospective (como o processo de design pode ser melhorado?).
+
+Este vídeo resume como a mentalidade ágil, com seu foco em pessoas, adaptabilidade e entrega de valor, é o motor de uma execução eficaz. Para você, como UX Designer, isso significa estar em um ambiente que valoriza a compreensão do usuário, a colaboração e a busca constante por soluções que realmente funcionem para as pessoas.

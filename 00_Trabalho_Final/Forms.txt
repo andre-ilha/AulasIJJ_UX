@@ -1,0 +1,50 @@
+01. Qual é a sua idade? 
+( ) 14 a 17 anos 
+( ) 18 a 24 anos 
+( ) 25 a 30 anos 
+( ) 31 a 40 anos 
+( ) 41 anos ou mais
+
+02. Qual é o seu nível de escolaridade? 
+( ) Ensino Fundamental (completo ou incompleto) 
+( ) Ensino Médio (completo ou incompleto) 
+( ) Ensino Superior (faculdade, completo ou incompleto) 
+( ) Pós-graduação (especialização, mestrado, doutorado)
+
+03. Qual é seu víncilo empregatício?
+( ) Trabalho (com ou sem carteira assinada) 
+( ) Sou autônomo(a) / Faço "freelas" 
+( ) Sou estagiário(a) ou jovem aprendiz 
+( ) Apenas estudo 
+( ) Não estudo nem trabalho no momento 
+( ) Outro ________________________
+
+04. Qual destas frases melhor descreve o seu conhecimento sobre finanças e investimentos?"
+
+( ) Sou iniciante, a maioria dos termos é completamente nova para mim. 
+( ) Entendo o básico do dia a dia (poupança, juros do cartão), mas me confundo com investimentos. 
+( ) Tenho um conhecimento intermediário, já ouvi falar da maioria dos termos, mas não sei explicar. 
+( ) Me considero avançado(a), entendo bem e consigo tomar minhas próprias decisões.
+
+
+05. Atualmente, como você costuma organizar ou controlar seu dinheiro no dia a dia? (mesada, salário, etc.)?"
+
+( ) Uso a conta do meu banco.
+( ) Uso algum aplicativo específico para isso.
+( ) Anoto em planilhas ou em um caderno.
+( ) Deixo com meus pais/responsáveis para me ajudar.
+( ) Não tenho um método de organização.
+
+06. Você já pensa na sua aposentadoria?
+( ) Sim
+( ) Não
+
+07. Quais são seus maiores medos ou preocupações em relação à aposentadoria?
+
+______________________________________________________
+
+
+
+08. Com qual banco você trabalha?
+
+______________________________________________________
